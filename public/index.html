@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting App</title>
+</head>
+<body>
+    <div style="text-align: center; margin-top: 20vh; font-size: 1.2rem;">
+        <h2 style="font-size: 2rem;">Welcome</h2>
+        <p>Please enter your name to receive a greeting.</p>
+
+        <form action="/greeting" method="POST">
+            <input type="text" name="name" placeholder="Enter your name" required style="font-size: 1.1rem; padding: 5px;">
+            <button type="submit" style="font-size: 1.1rem; padding: 5px 10px;">Get Greeting</button>
+        </form>
+    </div>
+</body>
+</html>
